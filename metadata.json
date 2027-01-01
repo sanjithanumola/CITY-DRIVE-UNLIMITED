@@ -1,0 +1,6 @@
+{
+  "name": "CITY DRIVE: UNLIMITED",
+  "description": "A realistic 3D open-world driving simulator featuring a living city, highways, bridge, mountain tunnel, AI traffic, dynamic weather and day-night cycle, garage customization, economy, and playable races and missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
